@@ -1,0 +1,13 @@
+:HL["/divanev/_next/static/chunks/27k22fkyg3m0f.css","style"]
+:HL["/divanev/_next/static/media/1d0bb6ba8433fca1-s.p.2zyohmvb-ks7f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/divanev/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/divanev/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/divanev/_next/static/media/ec33ee2db8337cf3-s.p.3fktc8x8zr9e8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/divanev/blog/stil-sahibi-gencler-icin-genc-odasi-dekorasyon-onerileri-kapak-stil-sahibi-gencler-icin-genc-odasi-dekorasyon-onerileri.webp","image"]
+:HL["/divanev/figma/chevrons.gif","image"]
+:HL["/divanev/figma/cb75dd9d4a40de45f7d46d2b325db704be8e9243.svg","image"]
+:HL["/divanev/figma/aee1c99f82b0f3c6dfcb2dc75e002719013df524.svg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"stil-sahibi-gencler-icin-genc-odasi-dekorasyon-onerileri","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
+0:{"b":"dYG_TomtNLZBqEEU5wvZU","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
